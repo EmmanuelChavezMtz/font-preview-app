@@ -1,0 +1,12 @@
+# Dependencias del proyecto Font Preview
+# Python 3.8+
+
+# Tkinter viene incluido con Python en la mayoría de las instalaciones
+# Si no está disponible, instalar:
+# - Ubuntu/Debian: sudo apt-get install python3-tk
+# - Fedora: sudo dnf install python3-tkinter
+# - macOS: Viene con Python
+# - Windows: Viene con Python
+
+# Para compilar a ejecutable (opcional)
+pyinstaller>=5.0
